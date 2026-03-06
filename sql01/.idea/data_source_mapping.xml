@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/sql01.sql" value="650945ca-8a08-4042-bdad-107098d10317" />
+    <file url="file://$PROJECT_DIR$/sql02.sql" value="650945ca-8a08-4042-bdad-107098d10317" />
+    <file url="file://$PROJECT_DIR$/sql03.sql" value="650945ca-8a08-4042-bdad-107098d10317" />
+    <file url="file://$PROJECT_DIR$/sql04.sql" value="650945ca-8a08-4042-bdad-107098d10317" />
+    <file url="file://$PROJECT_DIR$/sql05.sql" value="650945ca-8a08-4042-bdad-107098d10317" />
+  </component>
+</project>
